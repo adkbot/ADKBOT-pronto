@@ -1,0 +1,7 @@
+{
+  "name": "AI Media and Trading Co-Pilot",
+  "description": "An advanced dashboard leveraging Gemini AI for real-time voice conversations, video generation and analysis, image understanding, and simulated trading strategy assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
